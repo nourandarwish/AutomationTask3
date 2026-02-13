@@ -1,0 +1,20 @@
+<suite name="SwagLabsAutomation">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="testNGListeners.testClass"/>
+    </listeners>
+
+    <test name="LoginTests">
+        <classes>
+            <class name="Tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="InventoryTests">
+        <classes>
+            <class name="Tests.InventoryTest"/>
+        </classes>
+    </test>
+
+</suite>
